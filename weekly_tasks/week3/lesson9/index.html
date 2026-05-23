@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <title>Vue Mastery</title>
+        <link rel="stylesheet" href="./assets/styles.css">
+        <script src="https://unpkg.com/vue@3.0.0-beta.12/dist/vue.global.js"></script>
+    </head>
+    <body>
+        <div id="app">
+            <div class="nav-bar">
+            <h3 class="signature">NgThien16</h3>
+            </div>
+
+            <div class="cart">Cart({{ cart }})</div>
+
+            <product-display :premium="premium"></product-display>
+        
+        </div>
+
+        <script src="./main.js"></script>
+
+        <script src="./components/ProductDisplay.js"></script>
+
+        <script>
+            const mountedApp = app.mount('#app')
+        </script>
+    </body>
+</html>
+
